@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人文献检索"
+  short_description: "检索核验文献并按国内外分组导出 BibTeX/LaTeX"
+  default_prompt: "Use $literature-search to find and verify literature, classify domestic and international works, and export BibTeX plus LaTeX."
